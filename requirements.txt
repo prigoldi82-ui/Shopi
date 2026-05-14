@@ -1,0 +1,3 @@
+telethon
+user-agent
+requests
